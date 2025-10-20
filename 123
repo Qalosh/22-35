@@ -1,0 +1,9 @@
+cd my-test-pwa
+git init
+git add .
+git config --global user.name "Ваше ім’я"
+git config --global user.email "ваш@email.com"
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/ваш-логін/my-test-pwa.git
+git push -u origin main
